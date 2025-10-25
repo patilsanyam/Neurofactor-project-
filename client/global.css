@@ -121,12 +121,4 @@
   .gradient-text {
     @apply bg-gradient-to-r from-primary via-primary to-yellow-300 bg-clip-text text-transparent;
   }
-
-  .fade-in {
-    @apply animate-in fade-in duration-500;
-  }
-
-  .slide-up {
-    @apply animate-in slide-in-from-bottom-4 duration-500;
-  }
 }
