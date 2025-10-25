@@ -75,7 +75,8 @@ const FeaturedDishes = () => {
           {dishes.map((dish, index) => (
             <div
               key={dish.id}
-              className={`animate-in fade-in slide-in-from-bottom-8 duration-500 delay-${index * 100}`}
+              className="animate-in fade-in slide-in-from-bottom-8 duration-500"
+              style={{ animationDelay: `${index * 100}ms` }}
             >
               <div className="group h-full rounded-2xl overflow-hidden cursor-pointer transition-all duration-300 hover:shadow-2xl hover:shadow-primary/20">
                 {/* Image container */}
